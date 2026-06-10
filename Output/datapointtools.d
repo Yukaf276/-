@@ -1,0 +1,9 @@
+..\..\output\datapointtools.o: ..\..\Wifi\dataPointTools.c
+..\..\output\datapointtools.o: ..\..\Wifi\dataPointTools.h
+..\..\output\datapointtools.o: D:\MDK\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\datapointtools.o: D:\MDK\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\datapointtools.o: D:\MDK\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\datapointtools.o: D:\MDK\ARM\ARMCC\Bin\..\include\string.h
+..\..\output\datapointtools.o: ..\..\Wifi\common.h
+..\..\output\datapointtools.o: D:\MDK\ARM\ARMCC\Bin\..\include\stdbool.h
+..\..\output\datapointtools.o: D:\MDK\ARM\ARMCC\Bin\..\include\ctype.h

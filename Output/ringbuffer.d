@@ -1,0 +1,9 @@
+..\..\output\ringbuffer.o: ..\..\Wifi\ringbuffer.c
+..\..\output\ringbuffer.o: ..\..\Wifi\ringBuffer.h
+..\..\output\ringbuffer.o: D:\MDK\ARM\ARMCC\Bin\..\include\stdint.h
+..\..\output\ringbuffer.o: D:\MDK\ARM\ARMCC\Bin\..\include\stdio.h
+..\..\output\ringbuffer.o: D:\MDK\ARM\ARMCC\Bin\..\include\stdlib.h
+..\..\output\ringbuffer.o: D:\MDK\ARM\ARMCC\Bin\..\include\string.h
+..\..\output\ringbuffer.o: ..\..\Wifi\common.h
+..\..\output\ringbuffer.o: D:\MDK\ARM\ARMCC\Bin\..\include\stdbool.h
+..\..\output\ringbuffer.o: D:\MDK\ARM\ARMCC\Bin\..\include\ctype.h
